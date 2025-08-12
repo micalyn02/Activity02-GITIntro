@@ -1,2 +1,2 @@
-Name: Micalyn B. Tolentino (Team A) 
+Name: Micalyn B. Tolentino
 Date: August 12, 2025 
